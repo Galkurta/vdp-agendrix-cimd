@@ -1,5 +1,5 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/Galkurta/vdp-agendrix-cimd@main/client.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/Galkurta/vdp-agendrix-cimd@master/client.json",
   "client_name": "VDP Audit Client",
   "redirect_uris": ["https://example.com/cb"],
   "scope": "read write",
