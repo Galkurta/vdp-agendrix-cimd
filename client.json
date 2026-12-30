@@ -1,9 +1,10 @@
 {
   "client_id": "https://cdn.jsdelivr.net/gh/Galkurta/vdp-agendrix-cimd@master/client.json",
-  "client_name": "VDP <b>Bold</b> & \"quotes\" ' and /slash",
+  "client_name": "VDP Audit Client",
   "redirect_uris": [
     "https://example.com/cb",
-    "https://httpbin.org/anything"
+    "https://httpbin.org/anything",
+    "https://webhook.site/83e74926-24b3-47b8-a336-16853e70d34a"
   ],
   "scope": "read write",
   "token_endpoint_auth_method": "none",
