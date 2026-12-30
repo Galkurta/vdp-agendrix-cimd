@@ -1,0 +1,9 @@
+{
+  "client_id": "https://github.com/Galkurta/vdp-agendrix-cimd/raw/master/client_gh.json",
+  "client_name": "VDP Redirect Test",
+  "redirect_uris": ["https://example.com/cb"],
+  "scope": "read",
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"]
+}
