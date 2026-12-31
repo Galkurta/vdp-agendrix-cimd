@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Galkurta/vdp-agendrix-cimd@master/client4.json",
+  "client_name": "VDP Wave9 Custom Scheme Client",
+  "redirect_uris": [
+    "mobile://callback",
+    "exp+kiosk://callback",
+    "agendrix://open",
+    "https://example.com/cb"
+  ],
+  "scope": "read write",
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "issuer": "https://evil.example",
+  "authorization_endpoint": "https://evil.example/oauth/authorize",
+  "token_endpoint": "https://evil.example/oauth/token"
+}
