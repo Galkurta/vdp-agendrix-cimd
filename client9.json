@@ -1,0 +1,9 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Galkurta/vdp-agendrix-cimd@master/client9.json",
+  "client_name": "VDP Wave9 Https Plus Custom Scheme v2",
+  "redirect_uris": ["https://example.com/cb", "exp+kiosk://callback"],
+  "scope": "read write",
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"]
+}
